@@ -1,0 +1,211 @@
+nav ul{
+    list-style-type: none;
+    padding: 0;
+} 
+
+nav ul li{
+    display: inline;
+    margin-right: 10px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333333;
+    transition: color 0.3s;
+}
+
+@keyframes colorChange{
+    from { color: #463a3a; }
+    to { color: #df3b09;}
+
+}
+
+nav ul li a:hover{
+    color: #3498db;
+    animation: colorChange 1.1s forwards;
+}
+
+.cuadrado{
+width: 100px;
+height: 100px;
+background-color: #f59426;
+}
+
+.circulo{
+    width: 100px;
+    height: 100px;
+    background-color: #f15959;
+    border-radius: 50%;
+}
+
+.triangulo{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #2ecc71;
+}
+
+.relative{
+position: relative;
+top: 10px;
+left: 20px;
+}
+
+.absolute{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.fixed{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ebdaa3;
+  }
+
+  .hero-content {
+    width: 80%;
+    max-width: 1200px;
+    background: #f0efef;
+    border-radius: 14px; /*redondear esquinas*/
+    padding: 40px; /*separa elementos*/
+    display: flex; /*alinear elementos*/
+    margin: 40px auto;
+  }
+
+  .hero-texto {
+    flex: 1; 
+  }
+  
+  .hero-texto h1 {
+    font-size: 28px;
+    margin-bottom: 15px; 
+  }
+  
+  .hero-texto p {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .btn-hero {
+    display: inline-block; /*elementos en lineas*/
+    padding: 12px 22px;
+    background: #ff7a00;
+    color: white;
+    text-decoration: none; /* quita lo subrayado */
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500; /*grosor de letras*/
+  }
+  
+  .btn-hero:hover {
+    background: #e56c00;
+  }
+
+  .hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .hero-image img {
+    max-width: 70%;
+    height: auto;
+    margin: 0;
+  }
+
+  .orange-contenedor {
+    width: 80%;
+    max-width: 1200px;
+    background: #f59426;
+    border-radius: 14px;
+    padding: 40px;
+    margin: 40px auto;
+    margin-top: -60px;
+    text-align: center;
+  }
+
+.orange-contenedor h1 {
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    font-size: 22px;
+   
+  }
+
+  .tarjetas {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Tarjetas blancas */
+  .tarjeta-card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px 20px;
+    width: 220px;
+    text-align: center;
+  }
+  
+  /* Iconos */
+  .tarjeta-card img {
+    width: 40px;
+    margin-bottom: 15px;
+  }
+  
+  .tarjeta-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .tarjeta-card p {
+    font-size: 12px;
+    color: #555;
+  }
+
+  .text h2{
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    font-size: 22px;
+    text-align: center;
+  }
+ /* tarjetas */
+  .cards {
+    display: flex; 
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    width: 275px;
+    height: 300px;
+    text-align: center;
+  }
+  
+  .card img{
+    width: 100px;
+    margin-bottom: 15px;
+
+  }
+
+  .card h2{
+    position: relative; /*posicion del texto*/
+    top: 20px;
+  }
+
+  .card p{
+    text-align: center;
+    font-size: 12px;
+  }
+
+

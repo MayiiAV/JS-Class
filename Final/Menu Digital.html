@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium and Authentic </title>
+      <link rel="stylesheet" href="Styles.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+   <header>
+
+<h2 class="logo">The Best Experience </h2>
+
+<nav>
+
+<ul>
+
+<li><a href="#story">Our Story</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO PRINCIPAL -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Premium and Authentic</h1>
+
+<p>The Best Experience</p>
+
+<div class="hero-buttons">
+
+<a href="#" class="btn-primary" onclick="abrirReserva()">Reservar</a>
+<a href="#menu" class="btn-secondary">Ver Menu</a>
+
+</div>
+</div>
+</section>
+
+<!-- OUR STORY -->
+<section id="story" class="story">
+<div class="story-text">
+<h2>Our Story</h2>
+
+<p>
+El restaurante Premium and Authentic abrio sus puertas por primera vez en 1967, 
+desde entonces ha sido uno de los restaurantes mas distinguidos tanto por el publico dominicano
+como por los turistas que nos visitan de todo el mundo.
+</p>
+
+
+<a href="https://elmesondelacava.com/" class="read-btn">Leer mas</a>
+
+</div>
+
+</section>
+
+
+
+<!-- MENU (API) -->
+
+<section id="menu" class="menu-section">
+
+<h2>Nuestro Menu</h2>
+
+<p>Descubre nuestros deliciosos platos</p>
+
+<div class="botones-categorias">
+
+<button onclick="cargarCategoria('Chicken')">Chicken</button>
+
+<button onclick="cargarCategoria('Beef')">Beef</button>
+
+<button onclick="cargarCategoria('Seafood')">Seafood</button>
+
+</div>
+
+
+<div class="busqueda">
+
+<input type="text" id="buscarInput" placeholder="Buscar comida">
+
+<button onclick="buscarComida()">Buscar</button>
+
+</div>
+
+</section>
+
+
+<!-- CONTENEDOR DE COMIDAS -->
+
+<section class="contenedor" id="contenedor">
+
+</section>
+
+
+<footer id="contacto" class="footer">
+
+<div class="footer-container">
+
+<div class="footer-info">
+
+<h3>Premium and Authentic</h3>
+
+<p>Disfruta de las mejores carne y una experiencia gastronomica unica.</p>
+
+</div>
+
+
+<div class="footer-contacto">
+
+<h4>Contacto</h4>
+
+<p>Email: premiumA@gmail.com</p>
+<p>Telefono: +1 809 000 0000</p>
+<p>Ubicacion: Santo Domingo, Republica Dominicana</p>
+
+</div>
+
+<div class="footer-redes">
+
+<h4>Siguenos</h4>
+
+<a href="https://elmesondelacava.com/"><i class="fab fa-facebook-f"></i></a>
+<a href="https://elmesondelacava.com/"><i class="fab fa-twitter"></i></a>
+<a href="https://elmesondelacava.com/"><i class="fab fa-instagram"></i></a>
+</div>
+
+</div>
+
+<p class="copyright">© 2026 Premium and Authentic - Todos los derechos reservados</p>
+
+</footer>
+
+<!-- MODAL RESERVA -->
+<div id="modalReserva" class="modal-reserva">
+<div class="modal-contenido">
+<span class="cerrar" onclick="cerrarReserva()">×</span>
+
+<h2>Reservar Mesa</h2>
+
+<form>
+<input type="text" placeholder="Nombre" required>
+<input type="email" placeholder="Correo" required>
+<input type="date" required>
+<input type="time" required>
+<input type="number" placeholder="Personas" required>
+<button type="submit">Confirmar Reserva</button>
+
+</form>
+
+</div>
+
+</div>
+<script src="js.js"></script>
+
+
+
+</body>
+</html>

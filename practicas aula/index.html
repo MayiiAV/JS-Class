@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM</title>
+      <link rel="stylesheet" href="css.css">
+     <script src="./js.js"></script>
+</head>
+<body>
+   
+    <nav class="navbar">
+       <div class="logo">
+      <img src="imagenes/logo.jpg">
+        </div>
+
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#entrenadores">Entrenadores</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        
+        </ul>
+
+      
+        <button class="btn-nav" onclick="abrirModal()">Unete</button>
+
+<!-- modal pag flotante js -->
+<div id="modal" class="modal">
+    <div class="modal-contenido">
+
+        <span class="cerrar" onclick="cerrarModal()">&times;</span> <!--simbolo x para cerrar-->
+
+        <h2>Inscribete</h2>
+
+        <form>
+            <input type="text" placeholder="Nombre completo" required> <!--obliga a llenar los campos-->
+            <input type="email" placeholder="Correo electronico" required>
+            <input type="tel" placeholder="Telefono" required>
+            <button type="submit">Enviar</button>
+        </form>
+
+    </div>
+</div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-text">
+            <h1>Construye tu mejor version</h1>
+            <p>Entrena fuerte. Vive mejor. Resultados reales.</p>
+            <button class="btn-main">Ver Planes</button>
+        </div>
+
+         <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e" alt="gym">
+        </div>
+    </section>
+
+  <section id="planes" class="planes">
+        <h1>Nuestros Planes</h1>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Basico</h3>
+                <p>$30 / mes</p>
+                <ul>
+                    <li>Acceso al gym</li>
+                    <li>Area de cardio</li>
+                    <li>Pesas libres</li>
+                </ul>
+                <button>Elegir</button>
+            </div>
+
+            <div class="card destacado">
+                <h3>Pro</h3>
+                <p>$60 / mes</p>
+                <ul>
+                    <li>Todo lo anterior</li>
+                    <li>Clases grupales</li>
+                    <li>Entrenador personal</li>
+                </ul>
+                <button>Elegir</button>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section id="entrenadores" class="entrenadores">
+
+    <h1>Nuestros Entrenadores</h1>
+
+    <div class="trainers-container">
+
+        <div class="trainer-card">
+            <img src="https://blog.myatleta.com/wp-content/uploads/2024/10/entrenadores-de-musculacion-1.jpg" alt="Entrenador">
+            <h3>Carlos Ruiz</h3>
+            <p>Especialista en musculacion y fuerza</p>
+        </div>
+
+        <div class="trainer-card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b" alt="Entrenadora">
+            <h3>Rosa PersonalTrainer</h3>
+            <p>Entrenamiento funcional y HIIT</p>
+        </div>
+
+        <div class="trainer-card">
+            <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1" alt="Entrenador">
+            <h3>David Perez</h3>
+            <p>Crossfit y resistencia</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="contacto" class="contacto">
+
+    <h1>Contactanos</h1>
+    <p>¿Tienes preguntas? Escribenos y te responderemos pronto.</p>
+
+    <form id="formContacto">
+
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Tu mensaje" required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+
+    </form>
+
+    <p id="mensajeExito" class="mensaje-exito"></p>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

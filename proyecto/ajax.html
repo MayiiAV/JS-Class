@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galleria</title>
+    <link rel="stylesheet" href="ajax.css">
+     <script src="ajax.js"></script>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="home.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre mi</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="calculadora.html">Calculadora</a></li>
+             <li><a href="">IF</a></li>
+             <li><a href="">Bucles</a></li>
+             <li><a href="ajax.html">Galleria Perruanos</a></li>
+</ul>
+</nav>
+
+<div class="ajax-container">
+<h2>Encuentra tu Perrito Perfecto 🐶</h2>
+
+<p>Haz clic para descubrir perritos adorables</p>
+
+<button onclick="cargarPerro()">Descubrir Perrito</button>
+<button onclick="guardarFavorito()">Guardar Favorito ❤️</button>
+
+<p id="contador">Perritos descubiertos: 0</p>
+
+<p id="loading"></p>
+
+<img id="imagenPerro" width="350">
+
+<p id="mensaje"></p>
+
+<p id="favorito"></p>
+</div>
+
+</body>
+</html>

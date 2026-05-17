@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+       <link rel="stylesheet" href="calculadora.css">
+        <script src="calculadora.js"></script>
+</head>
+<body>
+       
+    <nav>
+        <ul>
+            <li><a href="home.html">Inicio</a></li>
+            <li><a href="sobre.html">Sobre mi</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="calculadora.html">Calculadora</a></li>
+             <li><a href="">IF</a></li>
+             <li><a href="">Bucles</a></li>
+             <li><a href="ajax.html">Galleria Perruanos</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenedor-calculadora">
+
+    <div class="calculadora">
+        <input type="text" id="pantalla" disabled>
+
+        <div class="botones">
+            <button onclick="borrar()">C</button>
+            <button onclick="agregar('/')">÷</button>
+            <button onclick="agregar('*')">×</button>
+            <button onclick="agregar('-')">−</button>
+
+            <button onclick="agregar('7')">7</button>
+            <button onclick="agregar('8')">8</button>
+            <button onclick="agregar('9')">9</button>
+            <button onclick="agregar('+')">+</button>
+
+            <button onclick="agregar('4')">4</button>
+            <button onclick="agregar('5')">5</button>
+            <button onclick="agregar('6')">6</button>
+            <button class="igual" onclick="calcular()">=</button>
+
+            <button onclick="agregar('1')">1</button>
+            <button onclick="agregar('2')">2</button>
+            <button onclick="agregar('3')">3</button>
+
+            <button class="cero" onclick="agregar('0')">0</button>
+            <button onclick="agregar('.')">.</button>
+        </div>
+    </div>
+
+</div>
+   
+
+ 
+</body>
+</html>
